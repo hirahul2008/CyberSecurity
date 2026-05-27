@@ -1,0 +1,4 @@
+#!/usr/bin/zsh
+echo "2 Tables"
+echo "========"
+for i 
